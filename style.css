@@ -1,0 +1,116 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #0d0f12;
+}
+
+.hero {
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    opacity: 0.9;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 32px;
+    background: #ff6b3d;
+    color: white;
+    font-weight: 600;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ff8a63;
+}
+
+.about-section{
+    background-color: #fff;
+}
+.about{
+    text-align: center;
+}
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Poppins", sans-serif;
+            background: #0d0f12;
+            color: #ffffff;
+        }
+
+        .about-section {
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+            background-color: #0d0f12;
+        }
+
+        .about-box {
+            background: #11141a;
+            padding: 40px;
+            max-width: 700px;
+            border-radius: 15px;
+            
+        }
+
+        .about-box:hover {
+            box-shadow: 0 0 25px rgba(255,255,255,0.15);
+        }
+
+        .about-box h2 {
+            font-size: 35px;
+            margin-bottom: 15px;
+            color: #4da6ff;
+        }
+
+        .about-box p {
+            font-size: 18px;
+            line-height: 1.7;
+        }
+.mom{
+    display: flex;
+}
+.img_about{
+    height: 300px;
+    border-radius: 30px;
+}
+.b{
+    background-color: rgb(31, 82, 176);
+    border-radius: 30px;
+    height: 50px;
+    width: 100px;
+}
+.section_com{
+    display: flex;
+    
+}
